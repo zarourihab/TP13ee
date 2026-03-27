@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Profil utilisateur</title>
+</head>
+<body>
+<h2>Informations du compte</h2>
+
+<div>
+    <img th:if="${avatar != 'Non disponible'}" th:src="${avatar}" alt="Photo de profil" width="120">
+</div>
+
+<p><strong>Nom :</strong> <span th:text="${fullName}"></span></p>
+<p><strong>Email :</strong> <span th:text="${emailAddress}"></span></p>
+
+<a th:href="@{/logout}">Déconnexion</a>
+</body>
+</html>
